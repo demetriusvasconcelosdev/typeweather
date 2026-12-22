@@ -15,3 +15,17 @@ Requires internet access for Open-Meteo geocoding and weather data.
 ## Verification
 
 Run `npm test` and `npm run build` with Node 24 or newer.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Digite Curitiba e consulte a previsão. A página resolve a localização e apresenta as temperaturas recebidas da Open-Meteo no momento da consulta.
+
+**1. Pesquisa de cidade**
+
+![Pesquisa de cidade](docs/fluxo/1.png)
+
+**2. Resultado e previsão por dia**
+
+![Resultado e previsão por dia](docs/fluxo/2.png)
+<!-- /fluxo -->
